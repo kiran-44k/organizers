@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 70%;
+    background: linear-gradient(to top,rgba(0,0,0,0)50%,rgba(0,0,0,0)50%),url(sub.jpg);
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    height: 109vh;
+    margin: auto;
+    width: 60%;
+    border: 3px solid #73AD21;
+    padding: 10px;
+}
+.main a{
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+    width: 60%;
+    padding: 10px;
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+    color: #fff720;
+}
